@@ -1,0 +1,6 @@
+{
+  "name": "SafeClick",
+  "description": "Detect. Think. Stay Safe. An interactive digital safety web app that helps students, families, and everyday internet users pause and check suspicious links before clicking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
